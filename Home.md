@@ -17,7 +17,7 @@ The following settings are added by the theme in the wordpress-administration in
 3. background color: which color to use in the background (default: white)
 4. color of objects (empty=random)
 5. second color (not suitable for all layouts, empty=random)
-[[/images/ccolors.JPG|customize colors]]
+[[/images/colors.JPG|customize colors]]
 
 ## The following canvas layouts are available:
 
