@@ -58,13 +58,24 @@ The following settings are added by the theme in the wordpress-administration in
 *   Rectangles (from big to small)
 <br/>[[/images/Folie20.jpg]]
 *   Wide Lines
+<br/>[[/images/Folie21.jpg]]
 *   Rectangles big
+<br/>[[/images/Folie22.jpg]]
 *   SVG pattern (for experts)
+<br/>[[/images/Folie23.jpg]]
 *   SVG random (for experts)
+<br/>[[/images/Folie24.jpg]]
 *   Title 1
+<br/>[[/images/Folie25.jpg]]
 *   Title 2
+<br/>[[/images/Folie26.jpg]]
 *   Title 3
+<br/>[[/images/Folie27.jpg]]
 *   Title 4
+<br/>[[/images/Folie28.jpg]]
 *   Title-Animation
+<br/>[[/images/Folie29.jpg]]
 *   Triangle 1 (random)
+<br/>[[/images/Folie30.jpg]]
 *   Triangle 2
+<br/>[[/images/Folie31.jpg]]
