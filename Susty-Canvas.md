@@ -8,6 +8,8 @@ The following settings are added by the theme in the wordpress-administration in
 1. canvas layout: to choose from different graphic icons.
 2. quantity/size: to influence the number or size of the icons.
 3. SVG Content: for advanced users who want to insert SVG.
+[[/images/customize.JPG|customize website information]]
+
 
 ## In the "Colors" section:
 1. lighten objects: lighten objects in background
