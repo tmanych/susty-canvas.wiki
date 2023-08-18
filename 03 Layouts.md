@@ -12,12 +12,14 @@ Please note that in the following views the colours have been set to light blue 
 # Arcs 4 (random lines)
 <br/>[[/images/Folie7.jpg]]
 # Arcs 5 (several arcs)
-<br/>[[/images/Folie40.jpg]]
+<br/>[[/images/Folie37.jpg]]
 # Art 1
 <br/>[[/images/Folie8.jpg]]
 # ~~Art 2~~ (removed)
 # Art 3
 <br/>[[/images/Folie10.jpg]]
+# Confetti
+<br/>[[/images/Folie38.jpg]]
 # Flowers 1
 <br/>[[/images/Folie11.jpg]]
 # Flowers 2
@@ -36,6 +38,8 @@ Please note that in the following views the colours have been set to light blue 
 <br/>[[/images/Folie18.jpg]]
 # Chess
 <br/>[[/images/Folie19.jpg]]
+# Mosaic
+<br/>[[/images/Folie39.jpg]]
 # Rectangles (from big to small)
 <br/>[[/images/Folie20.jpg]]
 # Wide Lines
@@ -60,3 +64,5 @@ Please note that in the following views the colours have been set to light blue 
 <br/>[[/images/Folie30.jpg]]
 # Triangle 2
 <br/>[[/images/Folie31.jpg]]
+# Waves
+<br/>[[/images/Folie40.jpg]]
