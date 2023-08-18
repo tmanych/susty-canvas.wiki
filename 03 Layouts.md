@@ -11,10 +11,11 @@ Please note that in the following views the colours have been set to light blue 
 <br/>[[/images/Folie6.jpg]]
 # Arcs 4 (random lines)
 <br/>[[/images/Folie7.jpg]]
+# Arcs 5 (several arcs)
+<br/>[[/images/Folie40.jpg]]
 # Art 1
 <br/>[[/images/Folie8.jpg]]
-# Art 2
-<br/>[[/images/Folie9.jpg]]
+# ~~Art 2~~ (removed)
 # Art 3
 <br/>[[/images/Folie10.jpg]]
 # Flowers 1
